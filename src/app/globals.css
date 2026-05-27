@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-pmba-navy: #0A192F;
+  --color-pmba-navy-light: #1E293B;
+  --color-pmba-ice: #F8FAFC;
+  --color-pmba-ice-dark: #F1F5F9;
+  --color-pmba-gold: #FBBF24;
+  --color-pmba-red: #EF4444;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  
+  --radius-lg: 0.75rem;
+}
+
+:root {
+  --background: #F8FAFC;
+  --foreground: #0F172A;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* Custom scrollbar para manter a fluidez e ser discreto */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #CBD5E1;
+  border-radius: 20px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background-color: #334155;
+}
+
+/* Utilitários nativos para esconder scrollbar quando necessário */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
